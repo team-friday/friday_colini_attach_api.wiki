@@ -1,1 +1,1 @@
-![database-modeling](https://github.com/team-friday/friday_colini_attach_api/assets/database-modeling.png)
+![database-modeling](https://github.com/team-friday/friday_colini_attach_api/blob/master/assets/database-modeling.png)
